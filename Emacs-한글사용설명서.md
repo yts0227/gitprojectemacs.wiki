@@ -6,4 +6,7 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 ## 설치법
 * Linux/Unix 설치법:
 * Windows 설치법:
+1) www.gnu.org/s/emacs : GNU 홈페이지에서 자신의 OS에 맞는 zip 파일 다운로드
+2) (Windows) 에서 바탕화면에 압축을 푼 후, bin 폴더 안의 runemacs.exe 실행
+
 * Mac 설치법:
