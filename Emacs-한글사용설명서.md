@@ -25,4 +25,5 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
      1. `$ brew install emacs --with-cocoa`
 
 # 실행화면
-![![](http://blog.daum.net/_blog/photoImage.do?blogid=0tp1r&imgurl=http://cfile206.uf.daum.net/original/21310137596C6839243B51)
+[![](http://blog.daum.net/_blog/photoImage.do?blogid=0tp1r&imgurl=http://cfile206.uf.daum.net/original/21310137596C6839243B51)
+![](http://blog.daum.net/yts0227/2)
