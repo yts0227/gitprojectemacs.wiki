@@ -13,4 +13,4 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 
 * Mac 설치법:
      1. Homebrew 실행
-     1. '$ brew install emacs --with-cocoa'
+     1. `$ brew install emacs --with-cocoa`
