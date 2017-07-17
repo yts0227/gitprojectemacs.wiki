@@ -29,3 +29,9 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 * 빨간 네모박스는 윈도우(window)라고 한다.
 * 파란 네모박스는 상태표시줄(mode-line)이라고 한다.
 * 상태표시줄 아래 빈칸은 미니버퍼(mini buffer)라고 한다.
+### 윈도우 인터페이스
+* Emacs Tutorial: 클릭을 하면 기본적으로 한글로 되어있는 튜토리얼이 나온다. 어색하게 번역이 돼있지만 이해하는데 어렵지 않다. 만약 영어나 다른 언어로 된 튜토리얼을 읽고 싶다면 메뉴의 Help에서 Emacs Tutorial (Choose language)를 클릭 후 원하는 언어 클릭을 하면 된다. 
+튜토리얼에는 Emacs를 사용하는데 있어서 필요한 기본적인 단축키들을 설명한다. 튜토리얼답게 중간중간 단축키를 연습을 시키는 문장들이 있다.
+* Emacs Guided Tour: GNU 홈페이지에서 Emacs의 특징에 관한 투어(설명)를 시켜준다. 사실 튜토리얼과 비슷하게 기본적인 단축키를 설명해주는데, 시각적으로 더 잘 되어있다. 
+* View Emacs Manual: Emacs에 대한 모든 것.
+* Absence of Warranty: GNU GPL을 쓴다.
