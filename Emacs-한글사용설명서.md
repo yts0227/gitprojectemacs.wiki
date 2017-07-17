@@ -26,3 +26,6 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 
 # 실행화면
 ![](http://cfile206.uf.daum.net/original/21310137596C6839243B51)
+* 빨간 네모박스는 윈도우(window)라고 한다.
+* 파란 네모박스는 상태표시줄(mode-line)이라고 한다.
+* 상태표시줄 아래 빈칸은 미니버퍼(mini buffer)라고 한다.
