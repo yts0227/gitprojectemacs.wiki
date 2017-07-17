@@ -38,3 +38,17 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 * View Emacs Manual: Emacs에 대한 모든 것.
 
 * Absence of Warranty: GNU GPL을 쓴다.
+
+# A Guided Tour of Emacs
+[Tour](https://www.gnu.org/software/emacs/tour/index.html)- 영문버전
+![](https://www.gnu.org/software/emacs/tour/images/splash.png)
+GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자체 문서화 실시간 편집기라고 부릅니다. 그러나 매뉴얼은 초보자들에게 Emacs가 할 수있는 것에 대해 거의 알려주지 않습니다. 여기, Emacs로 할 수 있는 것들을 설명하겠습니다
+단지 일반 텍스트 파일을 편집 할 수 있는 것 외에도 Emacs는 프로그램 작성, 실행 및 테스트 도구 뿐만 아니라 다양한 다른 언어 및 프로그래밍/마크 업 언어로 작성하는 데 도움이되는 특수 기능을 가지고 있습니다. ![](https://www.gnu.org/software/emacs/tour/images/hello.png)![](https://www.gnu.org/software/emacs/tour/images/latex.png)![](https://www.gnu.org/software/emacs/tour/images/code.png)
+Emacs는 GDB와 통합되어 IDE를 제공합니다. (M-x gdb)
+Emacs는 두 파일을 비교하여 차이점을 강조 표시 할 수 있습니다. (M-x ediff)
+Emacs는 파일 관리자입니다. (M-x dired)
+Emacs로 뉴스, 메일, RSS 피드를 읽을 수 있습니다. (M-x gnus)
+Emacs에서 테트리스도 할 수 있습니다. (M-x tetris)
+왜 어떤 사람들은 Emacs가 단지 텍스트 편집기가 아니라 거의 완전한 운영체제라고 생각하는지 보실 수 있습니다. 일부 사용자는 Emacs 내에서 거의 모든 작업을 수행 할 수 있다고 합니다.
+
+
