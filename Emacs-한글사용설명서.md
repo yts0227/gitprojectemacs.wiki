@@ -23,9 +23,9 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 ## 설치법
 
 * Linux 설치법(우분투):
-     1. sudo apt-add-repository -y ppa:adrozdoff/emacs
-        sudo apt update
-        sudo apt install emacs25
+     1. * sudo apt-add-repository -y ppa:adrozdoff/emacs
+        * sudo apt update
+        * sudo apt install emacs25
 
 * Windows 설치법:
      1. GNU Emacs 홈페이지 [Emacs](https://www.gnu.org/software/emacs/)에서 Windows 버튼 클릭 후 최신버전의 zip 파일 다운로드
@@ -33,9 +33,9 @@ GNU Emacs Manual에서는 Emacs를 확장과 커스터마이징이 가능한 자
 
 * Mac 설치법:
      1. Homebrew 실행
-     1. $ brew update
-        $ brew install emacs --with-cocoa
-        $ brew linkapps emacs
+     1. * $ brew update
+        * $ brew install emacs --with-cocoa
+        * $ brew linkapps emacs
 
 
 # 실행화면
@@ -104,11 +104,11 @@ Emacs는 이식성이 뛰어나다. GNU/Linux, BSD 및 기타 유닉스 파생 �
 
 Emacs를 처음 설치하는 경우 여기에 제시된 예제를 따라 할 수 있다. 먼저, Emacs를 처음 사용한다면 Emacs 튜토리얼을 읽어야한다. 실습을 통해 다음과 같은 많은 것들을 익히 게 될 것이다 :
 
--	Emacs의 시작과 종료
--	기본 텍스트 이동 및 편집 명령
--	파일 열기 및 저장
--	Emacs 개념 : 윈도우, 프레임, 파일, 버퍼
--	키 바인딩과 M-x로 명령 호출
+* -	Emacs의 시작과 종료
+* -	기본 텍스트 이동 및 편집 명령
+* -	파일 열기 및 저장
+* -	Emacs 개념 : 윈도우, 프레임, 파일, 버퍼
+* -	키 바인딩과 M-x로 명령 호출
 
 튜토리얼을 실행하려면 Emacs를 시작하고 C-h t를 입력하면 된다. (즉, Ctrl-h 다음에 t를 입력)
 이 투어에서 설명하는 모든 기능은 GNU Emacs 23에서 작동한다. 설명 된 일부 기능은 이전 버전의 Emacs에는 포함되지 않았지만 별도로 설치할 수 있다.
@@ -126,25 +126,25 @@ Emacs가 사용자에게 빠르고 효율적으로 작업하게 하는 한 가�
 
 가장 기본적인 버퍼 이동 명령은 포인트 (커서)를 행 (행) 또는 열 (문자)별로 이동한다.
 
-C-f	(forward) 한 문자 앞으로 커서이동
-C-n	(next line) 다음 줄로 커서이동
-C-b	(backward) 한 문자 뒤로 커서이동
-C-p	(previous line) 이전 줄로 커서이동
+* C-f	(forward) 한 문자 앞으로 커서이동
+* C-n	(next line) 다음 줄로 커서이동
+* C-b	(backward) 한 문자 뒤로 커서이동
+* C-p	(previous line) 이전 줄로 커서이동
 
 
 다음은 큰 단위로 이동할 수 있는 몇 가지 방법이다.
 
 
-C-e	줄의 끝
-M-b	한 단어 뒤로
-M-e	다음 문장
-C-v	다음 화면
-M->	버퍼의 끝
-C-a	줄의 시작점으로
-M-f	한 단어 앞으로
-M-a	이전 문장으로
-M-v	이전 화면으로
-M-<	버퍼의 시작으로
+* C-e	줄의 끝
+* M-b	한 단어 뒤로
+* M-e	다음 문장
+* C-v	다음 화면
+* M->	버퍼의 끝
+* C-a	줄의 시작점으로
+* M-f	한 단어 앞으로
+* M-a	이전 문장으로
+* M-v	이전 화면으로
+* M-<	버퍼의 시작으로
 
 이 단축키에 익숙해지면 손을 많이 움직일 필요가 없으므로 일 처리를 빠르게 할 수 있다. 그리고 이러한 키는 마우스를 사용하여 버퍼에서 이동하는 것보다 훨씬 빠르다. 
 
@@ -152,11 +152,11 @@ Emacs는 그때 그때 상황에 맞는 방법으로 이동할 수 있는 추가
 
 앞서 소개한 명령 중 많은 부분이 커서의 현재 위치와 관련된 위치로 이동하므로 반복적으로 사용할 수 있다 (예 : C-p C-p C-p를 사용하여 세 줄 뒤로 이동). 하지만 더 간단하게 접두사 인수를 사용하면 시간을 절약 할 수 있다. C-u 다음에 숫자를 쓰고, 그 후의 이동 명령은 지정된 횟수만큼 해당 명령을 반복한다. C-u [digit] 대신 M- [digit]를 사용할 수도 있다. 숫자를 지정하지 않고 C-u를 사용하면 기본값은 4이다. 숫자를 생략하던 안하던 어쨌든 점프하려는 단위의 수를 정확하게 모를 때 시간을 절약 할 수 있다.
 
-C-u 3 C-p	3줄 뒤로 
-C-u 10 C-f	10 단어 앞으로
-M-1 M-0 C-f	10 단어 앞으로
-C-u C-n	        4줄 앞으로
-C-u C-u C-n	16줄 앞으로
+* C-u 3 C-p	3줄 뒤로 
+* C-u 10 C-f	10 단어 앞으로
+* M-1 M-0 C-f	10 단어 앞으로
+* C-u C-n       4줄 앞으로
+* C-u C-u C-n	16줄 앞으로
  
 버퍼의 특정 행 번호로 바로 이동할 수도 있다.
 
@@ -164,8 +164,8 @@ M-g g	지정된 행 번호로 이동
 
 텍스트 검색은 버퍼에서 이동하는 편리한 방법이다. 특정 항목을 찾고 있을 때 단어 검색을 사용하여 선 또는 페이지 별로 하나하나 찾는 대신 바로 원하는 위치로 데려다 줄 수 있다. 
 
-C-s 단어	현재 커서 앞의 단어 찾기
-C-r 단어	현재 커서 뒤의 단어 찾기
+* C-s 단어	현재 커서 앞의 단어 찾기
+* C-r 단어	현재 커서 뒤의 단어 찾기
 
 버퍼에서 돌아 다니는 다른 방법 중 하나는 마크를 사용하는 것이다.
 
